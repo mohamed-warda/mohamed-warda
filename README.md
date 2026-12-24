@@ -1,26 +1,22 @@
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/shift.svg#still">
-  <img src="assets/shift.svg" width="100%" alt="Mohamed Warda. Full stack, going forward deployed. A pixel-art koshary shop in Cairo. Orders are on paper slips, the cook is lost and the queue is stuck. I walk in, leave the laptop in my bag, put on an apron and work a shift. I see a slip fall behind the counter. I put up one small screen, the cook tells me what I got wrong, I change it, and the line moves. Then I stay and eat with them.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/pass.svg#still">
+  <img src="assets/pass.svg" width="100%" alt="A guest pass: Mohamed Warda, full stack, going forward deployed. Behind it, a pixel-art office at night where two people are drowning in one group chat. I walk in, leave the laptop in my bag and sit down between them. I watch a normal day, build a small version and let them break it. In the morning it is live, and I am still at the table.">
 </picture></p>
 
-I'm Mohamed, a full stack engineer in Cairo, and I'm going forward deployed. I like software best when I'm standing next to the person who has to use it.
+I'm Mohamed, a full stack engineer in Cairo, going forward deployed. I like being in the room where the software gets used.
 
-The koshary shop is made up, but it's how I like to work. People can tell you what hurts. They can't always tell you why, because they stopped noticing it years ago. So I do the job with them for a while, and I watch where things fall.
+Most teams don't need a big system first. They need someone to sit down, watch a normal day, and notice the one group chat that everything leans on. That's where I start. Then I build something small, hand it over, and ask them to break it.
 
-Then I build one small thing they can try tonight. It will be a bit wrong. They tell me how, I fix it, and we go again.
-
-### The question under the question
+### From “can you add a button?” to shipped
 
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dig.svg#still">
-  <img src="assets/dig.svg" width="100%" alt="Someone stands by a wilted rose and asks: can you add a button? I ask why, and start digging. What happens before that? And before that? Three layers down I find a cracked pipe. I mend it, the water runs again and the rose blooms. Nobody needed the button.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/request.svg#still">
+  <img src="assets/request.svg" width="100%" alt="Listen: someone asks for a button. Dig: I find a cracked pipe under the request and mend it. Build: two ibis helpers hammer it together. Break: I hit it until it cracks, and send it back once. Ship: it is handed over, the water runs all the way and a rose opens.">
 </picture></p>
 
-A request is usually somebody's best guess at a solution. I take it seriously, and I still ask what happens just before it. Then I ask again.
+A request is usually somebody's best guess at a fix. I take it seriously, and I still dig under it. Sometimes the answer really is a button. Often it's a pipe.
 
-Sometimes the answer really is a button. Often it's a pipe.
-
-It's the same with AI. When it fits the problem, I build it to look things up first and answer second, so it starts from your data and not from a guess. When it doesn't fit, I'll say so.
+The two birds are my AI agents. They build fast, and they never ask why anyone wants the button. Asking is my part. So is trying to break it before you do.
 
 ### What I bring with me
 
@@ -41,15 +37,15 @@ It's the same with AI. When it fits the problem, I build it to look things up fi
 
 </details>
 
-### Where do things fall in your shop?
+### What does everyone keep asking in your group chat?
 
 <a href="mailto:MohamedWarda.Dev@gmail.com"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/paper-boat.svg#still">
   <img src="assets/paper-boat.svg" width="100%" alt="I sit on the edge of the Nile at dawn with an ibis beside me. A paper boat floats over. I open it, and it is a letter. The captions say: Something heavy, slow or stuck? Fold it into a boat. I read every one.">
 </picture></a>
 
-Send me a boat by [email](mailto:MohamedWarda.Dev@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamedwarda/). There's more of me at [mowarda.com](https://mowarda.com).
+Tell me by [email](mailto:MohamedWarda.Dev@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamedwarda/). There's more of me at [mowarda.com](https://mowarda.com).
 
 <sub>Warda is Arabic for rose. That's the flower in the corner.</sub>
 
-![Boats passed](https://komarev.com/ghpvc/?username=mohamed-warda&color=e8476a&style=flat-square&label=boats+passed)
+![Guest number](https://komarev.com/ghpvc/?username=mohamed-warda&color=1f8a8c&style=flat-square&label=guest+no.)

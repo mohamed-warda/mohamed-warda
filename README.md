@@ -1,65 +1,84 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Mohamed Warda: Software Developer, Distributed Systems, Applied AI"/>
-</p>
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-shift.svg#still">
+  <img src="assets/night-shift.svg" width="100%" alt="Pixel-art night on the Nile. Mohamed Warda, full stack, going forward deployed. A hotel clerk is waiting on a screen that is still loading. I get off a boat and listen to her first. Then I take the old records out of a 300 GB database, sail them across the river and store them in a pyramid. The sun comes up, her screen works again, and an ibis flies one old record back to her.">
+</picture></p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/mohamedwarda/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:MohamedWarda.Dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://mowarda.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <img src="https://komarev.com/ghpvc/?username=mohamed-warda&style=for-the-badge&color=22D3EE&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+I'm Mohamed, a full stack engineer in Cairo. I build hotel software at AliaICT with .NET, Python and Angular, working with teams in Egypt, Saudi Arabia and India.
 
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal intro: Mohamed Awad Warda, Full Stack Engineer at AliaICT in Cairo. Focus: C#, .NET, ASP.NET Core, Python, FastAPI; LangChain, LangGraph, RAG and AI agents; microservices and distributed systems; SQL Server, PostgreSQL, Redis, Elasticsearch."/>
-</p>
+The clerk up there is invented. The database isn't. It was 300 GB, still in production, and full of old records that nobody could simply delete. I built the system that moves them to an archive without losing the history.
 
-<h2 align="center">🧩 How I'm built</h2>
-<p align="center"><sub>My stack, drawn the way I like to build things: as a distributed system.</sub></p>
+That's the kind of work I want more of, so I'm heading for forward deployed engineering. I want to sit with the person who's waiting, find out what is really slow, and build the fix next to them.
 
-<p align="center">
-  <img src="assets/architecture.svg" width="100%" alt="My stack as a microservices architecture: Angular and React client, ASP.NET Core gateway with OAuth 2.0 and OpenIddict, .NET core services, a Python AI service with FastAPI, LangChain and LangGraph, Hangfire workers, a RabbitMQ event bus, SQL Server, PostgreSQL, Redis, Elasticsearch and Pinecone, shipped with Azure DevOps CI/CD, Docker and AWS."/>
-</p>
+### Sailing upstream
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,angular,react,ts,js,docker,aws,azure,postgres,redis,elasticsearch,rabbitmq,git&perline=16" alt="Toolbox icons"/>
-</p>
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/upstream.svg#still">
+  <img src="assets/upstream.svg" width="100%" alt="A felucca sails past the stops of my career. 2017, Mansoura: B.Eng, very good with honors. 2022, ITI: nine months of .NET and Angular. 2023, Nocks: a property platform and a CRM. 2024, AliaICT, Cairo: hotels, payments and RAG. Next, the field: closer to the people who use it.">
+</picture></p>
 
-<h2 align="center">🌱 git log --career</h2>
-<p align="center"><sub>Newest commit on top. Still pushing to <code>main</code>.</sub></p>
-
-<p align="center">
-  <img src="assets/journey.svg" width="100%" alt="Career timeline: Full Stack Engineer at AliaICT since March 2024; .NET Full Stack Developer at Nocks, June 2023 to March 2024; ITI Post Graduate Diploma, 2022 to 2023; B.Eng from Mansoura University, 2017 to 2022."/>
-</p>
+The Nile runs north, but the wind blows south. That's how boats have always sailed up it, against the current. Mansoura to Cairo is upstream.
 
 <details>
-<summary><b>📄 Prefer plain text? Expand the highlights</b></summary>
-<br/>
+<summary>What I did at each stop</summary>
 
-**AliaICT · Full Stack Engineer (.NET · Python · Angular)** · Mar 2024 – Present
-- Built AI-powered RAG backend services with Python, FastAPI, LangChain and LangGraph for intelligent data retrieval.
-- Built Nazeel's data archiving and retention system with a custom transactional replication flow, moving old records out of a 300 GB production database with millions of records without losing history.
-- Implemented a custom authorization server (OpenIddict, OAuth 2.0) to secure distributed systems.
-- Owned backend development for the Nazeel Guest Mobile App; integrated multiple payment gateways.
-- Contributed to an enterprise-scale OTA platform on microservices and to the Nazeel platform revamp.
-- Built and maintained CI/CD pipelines on Azure DevOps; worked with teams in Egypt, Saudi Arabia and India.
+**AliaICT, Full Stack Engineer** (March 2024 to now)
+- Built the archiving and retention system for Nazeel, a hotel platform, on a custom transactional replication flow. It moves old records out of a 300 GB production database.
+- Built RAG services with Python, FastAPI, LangChain and LangGraph.
+- Built a custom authorization server with OpenIddict and OAuth 2.0.
+- Owned the backend of the Nazeel Guest Mobile App and integrated several payment gateways.
+- Worked on a microservices travel booking platform, the Nazeel revamp, and CI/CD on Azure DevOps.
 
-**Nocks · .NET Full Stack Developer** · Jun 2023 – Mar 2024
-- Property sales platform: Angular frontend, RESTful APIs, comparison, favorites, reviews and tour booking, IdentityServer4 SSO.
-- Custom CRM: automated sales workflows with lead auto-assignment, client reassignment between teams and email notifications.
+**Nocks, .NET Full Stack Developer** (June 2023 to March 2024)
+- Property sales platform: Angular, REST APIs, comparison, favorites, reviews, tour booking, and single sign-on with IdentityServer4.
+- Custom CRM: leads assigned automatically, clients moved between teams, email notifications.
 
-**Education**
-- ITI: Post Graduate Diploma in Computer Science, Professional Web Development & BI (2022 – 2023)
-- Faculty of Engineering, Mansoura University: B.Eng, Very Good with Honors; graduation project graded Excellent (2017 – 2022)
+**ITI, Post Graduate Diploma** (2022 to 2023)
+- Professional Web Development and BI.
+
+**Mansoura University, B.Eng** (2017 to 2022)
+- Very good with honors. Graduation project graded excellent.
 
 </details>
 
-<h2 align="center">📡 Live signals</h2>
+### Ask the ibis
 
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=mohamed-warda&background=0D1117&border=30363D&stroke=30363D&ring=8B5CF6&fire=F472B6&currStreakNum=FFFFFF&sideNums=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&border_radius=12" alt="GitHub streak"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-warda&layout=compact&langs_count=8&hide=css,html,scss&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=30363D&border_radius=12" alt="Top languages"/>
-</p>
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ask-the-ibis.svg#still">
+  <img src="assets/ask-the-ibis.svg" width="100%" alt="Inside the archive. The clerk asks a question in plain words. The ibis searches the shelves, three records light up, and it brings them back. The answer is written from those records.">
+</picture></p>
 
-<p align="center">
-  <a href="mailto:MohamedWarda.Dev@gmail.com"><img src="assets/footer.svg" width="100%" alt="Built in Cairo, designed to scale, shipped to production"/></a>
-</p>
+In ancient Egypt the ibis was the bird of Thoth, the god of writing, who kept the records. Mine runs on FastAPI, LangChain and LangGraph.
+
+It's how I build with AI: search first, answer second. The model starts from your own data, not from a guess.
+
+### What I carry
+
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lamp.svg#still">
+  <img src="assets/lamp.svg" width="100%" alt="A temple wall carved with the tools I use: C#, .NET, ASP.NET Core, SignalR, Python, FastAPI, LangChain, LangGraph, RAG, OpenIddict, gRPC, Angular, TypeScript, React, SQL Server, PostgreSQL, Redis, Elasticsearch, RabbitMQ, Hangfire, Docker, AWS, Azure DevOps and Git. I walk past with a lamp and they light up. The captions say: What I bring with me. The problem picks the tool.">
+</picture></p>
+
+<details>
+<summary>The full list</summary>
+
+- **Backend:** C#, .NET, ASP.NET Core, EF Core, LINQ, SignalR, gRPC, Python, FastAPI
+- **AI:** LangChain, LangGraph, RAG, embeddings, semantic search, Pinecone
+- **Data:** SQL Server, transactional replication, PostgreSQL, Redis, Elasticsearch
+- **Systems:** microservices, RabbitMQ, Hangfire, OAuth 2.0, OpenIddict, IdentityServer4
+- **Frontend:** Angular, React, TypeScript, JavaScript
+- **Shipping:** Docker, AWS, Azure DevOps, CI/CD, Git
+
+</details>
+
+### Send me a boat
+
+<a href="mailto:MohamedWarda.Dev@gmail.com"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/paper-boat.svg#still">
+  <img src="assets/paper-boat.svg" width="100%" alt="I sit on the edge of the quay at dawn with the ibis beside me. A paper boat floats over. I open it, and it is a letter. The captions say: Something heavy, slow or stuck? Fold it into a boat. I read every one.">
+</picture></a>
+
+[Email me](mailto:MohamedWarda.Dev@gmail.com) about the thing that keeps people waiting where you work. I'm also on [LinkedIn](https://linkedin.com/in/mohamedwarda/), and there's more at [mowarda.com](https://mowarda.com).
+
+<sub>Warda is Arabic for rose. That's the flower in the corner.</sub>
+
+![Boats passed](https://komarev.com/ghpvc/?username=mohamed-warda&color=e8476a&style=flat-square&label=boats+passed)

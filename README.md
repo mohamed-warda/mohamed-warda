@@ -1,29 +1,31 @@
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/pass.svg#still">
-  <img src="assets/pass.svg" width="100%" alt="A guest pass: Mohamed Warda, full stack, going forward deployed. Behind it, a pixel-art office at night where two people are drowning in one group chat. I walk in, leave the laptop in my bag and sit down between them. I watch a normal day, build a small version and let them break it. In the morning it is live, and I am still at the table.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover.svg#still">
+  <img src="assets/cover.svg" width="100%" alt="Mohamed Warda. Full stack, going forward deployed. I stand in a small Nile boat at dusk in front of a big moon, smiling and holding up a lantern, with an ibis on the bow and a lighthouse in the distance.">
 </picture></p>
 
-I'm Mohamed, a full stack engineer in Cairo, going forward deployed. I like being in the room where the software gets used.
+I'm Mohamed, a full stack engineer in Cairo, going forward deployed. I'd rather stand next to a problem than read about it in a ticket. So I go to the people who have it, build the fix with them, and stay until it holds.
 
-Most teams don't need a big system first. They need someone to sit down, watch a normal day, and notice the one group chat that everything leans on. That's where I start. Then I build something small, hand it over, and ask them to break it.
-
-### From “can you add a button?” to shipped
+### From “we have a problem” to launch
 
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/request.svg#still">
-  <img src="assets/request.svg" width="100%" alt="Listen: someone asks for a button. Dig: I find a cracked pipe under the request and mend it. Build: two ibis helpers hammer it together. Break: I hit it until it cracks, and send it back once. Ship: it is handed over, the water runs all the way and a rose opens.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/launch.svg#still">
+  <img src="assets/launch.svg" width="100%" alt="Mission control at night, with an obelisk rocket on a launch pad by the pyramids. Listen: a woman says, we have a problem, we need a solution, and I write it down. Analyze: the problem becomes a graph on the big screen. Build: three ibis agents in headsets, api, ui and tests, each finish one section of the rocket. Verify: the light goes red, one section is cracked. Refine: only that section goes back to its agent and comes back fixed. Ship: three, two, one, I press the button, the obelisk lifts off and bursts into a rose.">
 </picture></p>
 
-A request is usually somebody's best guess at a fix. I take it seriously, and I still dig under it. Sometimes the answer really is a button. Often it's a pipe.
+It starts with someone saying “we have a problem, and we need a solution.” I listen first and write it down in their words. Then I take it apart and keep asking why, until it's a few small tasks that are clear enough to build.
 
-The two birds are my AI agents. They build fast, and they never ask why anyone wants the button. Asking is my part. So is trying to break it before you do.
+The birds in headsets are my AI agents, and the big screen is the workflow. Each agent gets one task: the API, the UI, the tests. They build side by side, then everything gets checked together. If a piece cracks, only that piece goes back to its agent, comes back fixed, and gets checked again.
 
-### What I bring with me
+The agents do a lot of the building. The listening, the analysis and the launch button are mine.
+
+### What goes in the bag
 
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lamp.svg#still">
-  <img src="assets/lamp.svg" width="100%" alt="A dark wall carved with the tools I use: C#, .NET, ASP.NET Core, SignalR, Python, FastAPI, LangChain, LangGraph, RAG, OpenIddict, gRPC, Angular, TypeScript, React, SQL Server, PostgreSQL, Redis, Elasticsearch, RabbitMQ, Hangfire, Docker, AWS, Azure DevOps and Git. I walk past with a lantern and they light up. The captions say: What I bring with me. The problem picks the tool.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bag.svg#still">
+  <img src="assets/bag.svg" width="100%" alt="Packing before I go out. A wall of tools: C#, .NET, ASP.NET Core, SignalR, Python, FastAPI, LangChain, LangGraph, RAG, AI agents, gRPC, Angular, TypeScript, React, SQL Server, PostgreSQL, Redis, Elasticsearch, RabbitMQ, Microservices, Docker, AWS, Azure DevOps and OpenIddict. I pull down only .NET, Microservices, AWS, LangGraph and RAG and drop them in my backpack. The ibis flies up and brings AI agents himself. Then we walk out of the door together.">
 </picture></p>
+
+I don't carry everything I know into the room. I take what the work needs, and the rest stays on the wall until I come back for it.
 
 <details>
 <summary>The full list</summary>
@@ -31,21 +33,21 @@ The two birds are my AI agents. They build fast, and they never ask why anyone w
 - **Backend:** C#, .NET, ASP.NET Core, EF Core, LINQ, SignalR, gRPC, Python, FastAPI
 - **Frontend:** Angular, React, TypeScript, JavaScript
 - **Data:** SQL Server, PostgreSQL, Redis, Elasticsearch
-- **AI:** LangChain, LangGraph, RAG, embeddings, semantic search, Pinecone
+- **AI:** AI agents, LangChain, LangGraph, RAG, embeddings, semantic search, Pinecone
 - **Systems:** microservices, RabbitMQ, Hangfire, OAuth 2.0, OpenIddict, IdentityServer4
 - **Shipping:** Docker, AWS, Azure DevOps, CI/CD, Git
 
 </details>
 
-### What does everyone keep asking in your group chat?
+### Your turn
 
 <a href="mailto:MohamedWarda.Dev@gmail.com"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/paper-boat.svg#still">
-  <img src="assets/paper-boat.svg" width="100%" alt="I sit on the edge of the Nile at dawn with an ibis beside me. A paper boat floats over. I open it, and it is a letter. The captions say: Something heavy, slow or stuck? Fold it into a boat. I read every one.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/boats.svg#still">
+  <img src="assets/boats.svg" width="100%" alt="Something stuck? Send me a boat. I sit on the quay at sunrise with the ibis beside me, waving, while paper boats drift in across the Nile.">
 </picture></a>
 
-Tell me by [email](mailto:MohamedWarda.Dev@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamedwarda/). There's more of me at [mowarda.com](https://mowarda.com).
+Send it by [email](mailto:MohamedWarda.Dev@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamedwarda/). There's more of me at [mowarda.com](https://mowarda.com).
 
-<sub>Warda is Arabic for rose. That's the flower in the corner.</sub>
+<sub>Warda is Arabic for rose. That's the flower next to my name.</sub>
 
-![Guest number](https://komarev.com/ghpvc/?username=mohamed-warda&color=1f8a8c&style=flat-square&label=guest+no.)
+![Boats so far](https://komarev.com/ghpvc/?username=mohamed-warda&color=e8476a&style=flat-square&label=boats+so+far)

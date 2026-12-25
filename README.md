@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover.svg#still">
-  <img src="assets/cover.svg" width="100%" alt="Mohamed Warda. Full stack, going forward deployed. An empty desk in the evening. The chair is still turning, the coffee is still hot, and a note on the monitor says: gone to see the problem. Outside the open door I am walking away with my backpack. An ibis comes in, looks at the note, and runs out after me.">
+  <img src="assets/cover.svg" width="100%" alt="Mohamed Warda. An empty desk in the evening. The chair is still turning, the coffee is still hot, and a sticky note taped to the monitor says: out for work. Outside the open door I am walking away with my backpack. An ibis comes in, looks at the note, and runs out after me.">
 </picture></p>
 
 I'm Mohamed, a full stack engineer in Cairo, going forward deployed. I'd rather stand next to a problem than read about it in a ticket. So I go to the people who have it, build the fix with them, and stay until it holds.

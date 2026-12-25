@@ -42,12 +42,10 @@ I don't carry everything I know into the room. I take what the work needs, and t
 ### Your turn
 
 <a href="mailto:MohamedWarda.Dev@gmail.com"><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/boats.svg#still">
-  <img src="assets/boats.svg" width="100%" alt="Something stuck? Send me a boat. I sit on the quay at sunrise with the ibis beside me, waving, while paper boats drift in across the Nile.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/notes.svg#still">
+  <img src="assets/notes.svg" width="100%" alt="Something stuck? Leave me a note. My front door on a quiet evening, with a sign that says out. People have left notes along the pavement. An ibis picks them up one by one, posts them through the letterbox, turns round, and finds more.">
 </picture></a>
 
-Send it by [email](mailto:MohamedWarda.Dev@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamedwarda/). There's more of me at [mowarda.com](https://mowarda.com).
+Leave it by [email](mailto:MohamedWarda.Dev@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamedwarda/). There's more of me at [mowarda.com](https://mowarda.com).
 
-<sub>Warda is Arabic for rose. That's the flower you keep seeing.</sub>
-
-![Boats so far](https://komarev.com/ghpvc/?username=mohamed-warda&color=e8476a&style=flat-square&label=boats+so+far)
+![Visitors](https://komarev.com/ghpvc/?username=mohamed-warda&color=e8476a&style=flat-square&label=visitors)

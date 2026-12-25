@@ -1,6 +1,6 @@
 <p><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cover.svg#still">
-  <img src="assets/cover.svg" width="100%" alt="Mohamed Warda. Full stack, going forward deployed. I stand in a small Nile boat at dusk in front of a big moon, smiling and holding up a lantern, with an ibis on the bow and a lighthouse in the distance.">
+  <img src="assets/cover.svg" width="100%" alt="Mohamed Warda. Full stack, going forward deployed. An empty desk in the evening. The chair is still turning, the coffee is still hot, and a note on the monitor says: gone to see the problem. Outside the open door I am walking away with my backpack. An ibis comes in, looks at the note, and runs out after me.">
 </picture></p>
 
 I'm Mohamed, a full stack engineer in Cairo, going forward deployed. I'd rather stand next to a problem than read about it in a ticket. So I go to the people who have it, build the fix with them, and stay until it holds.
@@ -48,6 +48,6 @@ I don't carry everything I know into the room. I take what the work needs, and t
 
 Send it by [email](mailto:MohamedWarda.Dev@gmail.com) or on [LinkedIn](https://linkedin.com/in/mohamedwarda/). There's more of me at [mowarda.com](https://mowarda.com).
 
-<sub>Warda is Arabic for rose. That's the flower next to my name.</sub>
+<sub>Warda is Arabic for rose. That's the flower you keep seeing.</sub>
 
 ![Boats so far](https://komarev.com/ghpvc/?username=mohamed-warda&color=e8476a&style=flat-square&label=boats+so+far)
